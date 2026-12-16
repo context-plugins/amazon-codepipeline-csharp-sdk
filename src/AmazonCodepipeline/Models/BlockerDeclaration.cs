@@ -19,8 +19,9 @@ public record BlockerDeclaration
     /// <summary>
     /// Reserved for future use.
     /// </summary>
+    [JsonInclude]
     [JsonPropertyName("type")]
-    public string Type { get; } = "Schedule";
+    public string Type { get; private init; } = "Schedule";
 
     [JsonExtensionData]
     public AdditionalProperties AdditionalProperties { get; init; } = [];

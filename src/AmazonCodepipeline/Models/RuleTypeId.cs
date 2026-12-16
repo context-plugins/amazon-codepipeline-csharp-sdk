@@ -10,8 +10,9 @@ public record RuleTypeId
     /// <summary>
     /// A category defines what kind of rule can be run in the stage, and constrains the provider type for the rule. The valid category is Rule.
     /// </summary>
+    [JsonInclude]
     [JsonPropertyName("category")]
-    public string Category { get; } = "Rule";
+    public string Category { get; private init; } = "Rule";
 
     /// <summary>
     /// The creator of the rule being called. The valid value for the Owner field in the rule category is AWS.

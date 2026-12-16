@@ -12,6 +12,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCodepipeline/Api/Operations.
 - **Signature**: `AcknowledgeJob2(AcknowledgeJob2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `XAmzTarget`
 - **Returns**: `void` (Task)
+- **Result**: `Task<ApiResult<VoidResponse, AcknowledgeJob2Error>> AcknowledgeJob2AsResult(AcknowledgeJob2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<AcknowledgeJob2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetNoContent([NotNullWhen(true)] out RawError? value)` [400] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -27,6 +28,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCodepipeline/Api/Operations.
 - **Signature**: `AcknowledgeThirdPartyJob2(AcknowledgeThirdPartyJob2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `XAmzTarget`
 - **Returns**: `void` (Task)
+- **Result**: `Task<ApiResult<VoidResponse, AcknowledgeThirdPartyJob2Error>> AcknowledgeThirdPartyJob2AsResult(AcknowledgeThirdPartyJob2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<AcknowledgeThirdPartyJob2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetNoContent([NotNullWhen(true)] out RawError? value)` [400] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -42,6 +44,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCodepipeline/Api/Operations.
 - **Signature**: `ListDeployActionExecutionTargets(ListDeployActionExecutionTargetsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `XAmzTarget`
 - **Returns**: `void` (Task)
+- **Result**: `Task<ApiResult<VoidResponse, ListDeployActionExecutionTargetsError>> ListDeployActionExecutionTargetsAsResult(ListDeployActionExecutionTargetsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListDeployActionExecutionTargetsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetNoContent([NotNullWhen(true)] out RawError? value)` [400] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -57,6 +60,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCodepipeline/Api/Operations.
 - **Signature**: `ListRuleExecutions(ListRuleExecutionsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `XAmzTarget`
 - **Returns**: `void` (Task)
+- **Result**: `Task<ApiResult<VoidResponse, ListRuleExecutionsError>> ListRuleExecutionsAsResult(ListRuleExecutionsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListRuleExecutionsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetNoContent([NotNullWhen(true)] out RawError? value)` [400] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -72,6 +76,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCodepipeline/Api/Operations.
 - **Signature**: `ListRuleTypes(ListRuleTypesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `XAmzTarget`
 - **Returns**: `void` (Task)
+- **Result**: `Task<ApiResult<VoidResponse, ListRuleTypesError>> ListRuleTypesAsResult(ListRuleTypesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListRuleTypesError>` — **Case A (typed)**
 - **Error accessors**: `TryGetNoContent([NotNullWhen(true)] out RawError? value)` [400] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -87,6 +92,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCodepipeline/Api/Operations.
 - **Signature**: `OverrideStageCondition(OverrideStageConditionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `XAmzTarget`
 - **Returns**: `void` (Task)
+- **Result**: `Task<ApiResult<VoidResponse, OverrideStageConditionError>> OverrideStageConditionAsResult(OverrideStageConditionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<OverrideStageConditionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetNoContent([NotNullWhen(true)] out RawError? value)` [400, 409] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -102,6 +108,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCodepipeline/Api/Operations.
 - **Signature**: `PollForJobs2(PollForJobs2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `XAmzTarget`
 - **Returns**: `void` (Task)
+- **Result**: `Task<ApiResult<VoidResponse, PollForJobs2Error>> PollForJobs2AsResult(PollForJobs2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<PollForJobs2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetNoContent([NotNullWhen(true)] out RawError? value)` [400] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -117,6 +124,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCodepipeline/Api/Operations.
 - **Signature**: `PollForThirdPartyJobs2(PollForThirdPartyJobs2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `XAmzTarget`
 - **Returns**: `void` (Task)
+- **Result**: `Task<ApiResult<VoidResponse, PollForThirdPartyJobs2Error>> PollForThirdPartyJobs2AsResult(PollForThirdPartyJobs2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<PollForThirdPartyJobs2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetNoContent([NotNullWhen(true)] out RawError? value)` [400] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -132,6 +140,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCodepipeline/Api/Operations.
 - **Signature**: `RetryStageExecution2(RetryStageExecution2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `XAmzTarget`
 - **Returns**: `void` (Task)
+- **Result**: `Task<ApiResult<VoidResponse, RetryStageExecution2Error>> RetryStageExecution2AsResult(RetryStageExecution2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<RetryStageExecution2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetNoContent([NotNullWhen(true)] out RawError? value)` [400, 409] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -147,6 +156,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCodepipeline/Api/Operations.
 - **Signature**: `RollbackStage(RollbackStageRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `XAmzTarget`
 - **Returns**: `void` (Task)
+- **Result**: `Task<ApiResult<VoidResponse, RollbackStageError>> RollbackStageAsResult(RollbackStageRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<RollbackStageError>` — **Case A (typed)**
 - **Error accessors**: `TryGetNoContent([NotNullWhen(true)] out RawError? value)` [400, 409] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

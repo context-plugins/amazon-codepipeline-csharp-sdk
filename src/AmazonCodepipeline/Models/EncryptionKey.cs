@@ -19,8 +19,9 @@ public record EncryptionKey
     /// <summary>
     /// The type of encryption key, such as an Amazon Web Services KMS key. When creating or updating a pipeline, the value must be set to 'KMS'.
     /// </summary>
+    [JsonInclude]
     [JsonPropertyName("type")]
-    public string Type { get; } = "KMS";
+    public string Type { get; private init; } = "KMS";
 
     [JsonExtensionData]
     public AdditionalProperties AdditionalProperties { get; init; } = [];

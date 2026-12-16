@@ -12,6 +12,7 @@ Accessor: `client.Executions` · Source: `src/AmazonCodepipeline/Api/Executions.
 - **Signature**: `GetPipelineExecution2(GetPipelineExecution2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `XAmzTarget`
 - **Returns**: `void` (Task)
+- **Result**: `Task<ApiResult<VoidResponse, GetPipelineExecution2Error>> GetPipelineExecution2AsResult(GetPipelineExecution2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetPipelineExecution2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetNoContent([NotNullWhen(true)] out RawError? value)` [400] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -27,6 +28,7 @@ Accessor: `client.Executions` · Source: `src/AmazonCodepipeline/Api/Executions.
 - **Signature**: `StartPipelineExecution2(StartPipelineExecution2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `XAmzTarget`
 - **Returns**: `void` (Task)
+- **Result**: `Task<ApiResult<VoidResponse, StartPipelineExecution2Error>> StartPipelineExecution2AsResult(StartPipelineExecution2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<StartPipelineExecution2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetNoContent([NotNullWhen(true)] out RawError? value)` [400, 409] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
